@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fam Dine</title>
+  <link rel="stylesheet" href="Menu.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <!-- Optional: Add actual font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <nav id="navbar">
+        <div class="logo">Fam Dine</div>
+        <ul>
+          <li><a href="Index.html">Home</a></li>
+          <li><a href="Menu.html">Menu</a></li>
+          <li><a href="Order.html">Order</a></li>
+          <li><a href="About.html">About us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div id="menu">
+      <div class="heading">
+        <h1>Menu</h1>
+        <h3>Today's Special Menu</h3>
+      </div>
+
+      <!-- Card 1 -->
+      <div class="card">
+        <img src="Img3.jpg" alt="Momos">
+        <div class="details">
+          <div class="details-sub">
+            <h5>Momos</h5>
+            <h5 class="price">₹75</h5>
+          </div>
+          <p>Steamed Momos – Delicate dumplings filled with your choice of chicken, vegetables, or paneer, steamed to perfection and served with our house-made tangy chili sauce. Light, flavorful, and the perfect start to any meal.</p>
+          <button onclick="addToCart('Momos',75)">Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <img src="Pizza.jpeg" alt="Pizza">
+        <div class="details">
+          <div class="details-sub">
+            <h5>Pizza</h5>
+            <h5 class="price">₹650</h5>
+          </div>
+          <p>Craving something cheesy, crispy, and completely satisfying? Our artisan pizzas are made with hand-tossed dough, premium toppings, and gooey, melted cheese — baked to golden perfection. From classic Margherita to bold BBQ Chicken or spicy Peri-Peri, there's a pizza for every mood.</p>
+          <button onclick="addToCart('Pizza',650)">Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <img src="Sushi.jpeg" alt="Sushi">
+        <div class="details">
+          <div class="details-sub">
+            <h5>Sushi</h5>
+            <h5 class="price">₹200</h5>
+          </div>
+          <p>Fresh, delicate rolls made with vinegared rice, seafood, and vegetables. Our sushi offers an authentic Japanese experience with a variety of options from California rolls to classic nigiri.</p>
+          <button onclick="addToCart('Sushi',200)">Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card">
+        <img src="Tacos.jpeg" alt="Tacos">
+        <div class="details">
+          <div class="details-sub">
+            <h5>Tacos</h5>
+            <h5 class="price">₹180</h5>
+          </div>
+          <p>Get ready to bite into bold, mouthwatering flavor with our freshly made tacos! Each taco is packed with seasoned fillings, vibrant toppings, and wrapped in warm tortillas. Pure street-style goodness!</p>
+          <button onclick="addToCart('Tacos',180)">Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="card">
+        <img src="Chicken tikka masala.jpeg" alt="Chicken tikka masala">
+        <div class="details">
+          <div class="details-sub">
+            <h5>Chicken Tikka Masala</h5>
+            <h5 class="price">₹200</h5>
+          </div>
+          <p>Indulge in rich, bold flavors of our Chicken Tikka Masala — marinated chicken in a creamy tomato sauce with Indian spices. Served with rice or naan. A true comfort dish!</p>
+          <button onclick="addToCart('Chicken tikka masala',200)">Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="card">
+        <img src="Biryani.jpeg" alt="Biryani">
+        <div class="details">
+          <div class="details-sub">
+            <h5>Biryani</h5>
+            <h5 class="price">₹100</h5>
+          </div>
+          <p>Aromatic basmati rice layered with spiced meat or vegetables, slow-cooked for depth and flavor. Our biryani brings the soul of Indian cuisine to your plate!</p>
+          <button onclick="addToCart('Biryani',100)">Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="card">
+        <img src="chicken-hakkaschezwan-noodles-served-bowl-600nw-1377423506.webp" alt="Hakka noodles">
+        <div class="details">
+          <div class="details-sub">
+            <h5>Hakka Noodles</h5>
+            <h5 class="price">₹100</h5>
+          </div>
+          <p>Quick, tasty noodles tossed with vegetables and sauces — the perfect Indo-Chinese fusion dish. Hot, spicy, and loved by everyone!</p>
+          <button onclick="addToCart('Hakka noodles',100)">Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="card">
+        <img src="Gulab Jamun.jpeg" alt="Gulab jamun">
+        <div class="details">
+          <div class="details-sub">
+            <h5>Gulab Jamun</h5>
+            <h5 class="price">₹50</h5>
+          </div>
+          <p>Golden-fried dough balls soaked in fragrant rose-cardamom syrup. Served hot or cold, these are a beloved Indian dessert classic!</p>
+          <button onclick="addToCart('Gulab jamun',50)">Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Card 9 -->
+      <div class="card">
+        <img src="Dosa.jpeg" alt="Dosa">
+        <div class="details">
+          <div class="details-sub">
+            <h5>Dosa</h5>
+            <h5 class="price">₹50</h5>
+          </div>
+          <p>Masala Dosa – Crispy crepe filled with spiced potato, served with coconut chutney and sambar. Also available: Plain | Rava | Onion | Cheese Dosa.</p>
+          <button onclick="addToCart('Dosa',50)">Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Card 10 -->
+      <div class="card">
+        <img src="Sandwich.jpeg" alt="Sandwich">
+        <div class="details">
+          <div class="details-sub">
+            <h5>Sandwich</h5>
+            <h5 class="price">₹100</h5>
+          </div>
+          <p>Freshly made sandwiches with crisp veggies, meats, and spreads between soft, toasted bread. Quick, satisfying, and always delicious.</p>
+          <button onclick="addToCart('Sandwich',100)">Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Card 11 -->
+      <div class="card">
+        <img src="schezwan-chicken-fried-rice-black-260nw-1517080031.webp" alt="Fried rice">
+        <div class="details">
+          <div class="details-sub">
+            <h5>Fried Rice</h5>
+            <h5 class="price">₹100</h5>
+          </div>
+          <p>Fragrant jasmine rice stir-fried with veggies and your choice of chicken, shrimp, or tofu in savory sauce. A quick and hearty meal!</p>
+          <button onclick="addToCart('Fried rice',100)">Add To Cart</button>
+        </div>
+      </div>
+
+      <!-- Card 12 -->
+      <div class="card">
+        <img src="Pav Bhaji.jpeg" alt="Pav bhaji">
+        <div class="details">
+          <div class="details-sub">
+            <h5>Pav Bhaji</h5>
+            <h5 class="price">₹100</h5>
+          </div>
+          <p>Bold, spicy mashed vegetable curry served with toasted buttery pav (bread). A Mumbai street food classic that never disappoints!</p>
+          <button onclick="addToCart('Pav bhaji',100)">Add To Cart</button>
+        </div>
+      </div>
+
+    </div> <!-- end of menu -->
+  </div> <!-- end of container -->
+</body>
+</html>
